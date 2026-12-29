@@ -1,0 +1,25 @@
+{
+  "name": "claude-pebble",
+  "author": "rohitchannazhi",
+  "version": "1.0.0",
+  "description": "Ask Claude by voice from a Pebble watch",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "scripts": { "test": "node --test test/unit.test.js" },
+  "dependencies": { "@rebble/clay": "^1.1.0" },
+  "pebble": {
+    "displayName": "Claude",
+    "uuid": "201eebdf-a7e6-4ac1-b538-35e5e6096608",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["emery", "gabbro", "flint"],
+    "watchapp": { "watchface": false },
+    "capabilities": ["configurable"],
+    "messageKeys": [
+      "RequestId", "Prompt", "NewChat",
+      "Ready", "QuickPrompts", "ConfirmVoice",
+      "Question", "Chunk", "Done", "Error"
+    ],
+    "resources": { "media": [] }
+  }
+}

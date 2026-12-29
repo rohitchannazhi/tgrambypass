@@ -1,3 +1,4 @@
+build/
 node_modules/
-data/
-.env
+.lock-waf*
+__pycache__/
